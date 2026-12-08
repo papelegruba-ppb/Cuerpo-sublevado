@@ -142,15 +142,17 @@ Carpeta: `Cuerpo sublevado` (`FAHdImGTBbg`).
 La carpeta devuelve estas piezas como imágenes cargadas, no como diseños editables independientes. Su presencia en Canva no demuestra que estén publicadas, aprobadas ni programadas.
 
 ### Estado editorial actualizado
-**Ya publicado y no duplicar:**
+**Ya publicado y no duplicar (confirmado por la creadora):**
 - Carrusel de frases que minimizan el dolor crónico (18/11).
 - Publicación sobre luchar para que te escuchen y conseguir respuestas médicas (08/12).
+- «Ocho años después, nuevas preguntas».
+- «Consulta médica genial».
 
-**Preparado en Canva, pendiente de revisar contenido final y publicación:**
+La creadora confirma que estas dos últimas también están publicadas, aunque no aparecen en el conjunto de filas devuelto por la consulta limitada de Windsor. Su estado de publicación prevalece sobre la inferencia basada en esa consulta.
+
+**Pendiente de revisar contenido final y publicación:**
 - Restricciones para hacer ejercicio en casa.
 - Trabajo remoto / esfuerzo.
-- Ocho años después, nuevas preguntas.
-- Consulta médica genial.
 - Ansiedad Flipante.
 - Suegra y trabajo / Suegra y trabajo cansado.
 
@@ -159,9 +161,13 @@ La carpeta devuelve estas piezas como imágenes cargadas, no como diseños edita
 - Buena cara, batalla interna; reunión acogedora; no me acostumbro al dolor; migraña en una noche de concierto; hoy no estoy para nadie: recursos presentes en Canva, pero su estado de publicación no queda verificado por la consulta limitada de Instagram.
 
 ### Próximo flujo
-1. No repetir las dos publicaciones verificadas.
+1. No repetir las cuatro publicaciones confirmadas como publicadas.
 2. Abrir y revisar las imágenes existentes en Canva antes de decidir qué reutilizar; mantener protagonista, estilo y composición aprobados.
-3. Priorizar la pieza de ejercicio en casa (ya hay imagen y texto trabajado), después trabajo remoto y luego «Ocho años después, nuevas preguntas».
+3. Priorizar la pieza de ejercicio en casa (ya hay imagen y texto trabajado), después trabajo remoto y luego revisar «Ansiedad flipante» y «Suegra y trabajo».
 4. Comprobar el histórico anterior al 8 de noviembre desde Instagram/otra fuente si se necesita un inventario completo.
 5. Revisar Fanpage Karma para confirmar si existe algún borrador o publicación programada; no marcar nada como programado sin comprobarlo.
 6. Obtener aprobación de la creadora para cada publicación antes de programar o publicar.
+
+
+### Corrección de estado — confirmación de la creadora
+La creadora confirma expresamente que **«Ocho años después, nuevas preguntas»** y **«Consulta médica genial»** ya están publicadas. Ambas pasan a estado publicado y quedan excluidas de cualquier cola de programación. La consulta de Windsor.ai disponible solo cubrió el último mes y no debe usarse como histórico exhaustivo.
