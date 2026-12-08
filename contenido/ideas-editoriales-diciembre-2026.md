@@ -94,3 +94,74 @@ Orden editorial provisional; no son fechas de publicación ni programación conf
 - Mantener la estructura de copy aprobada: gancho emocional, desarrollo breve, reivindicación, CTA corto, SEO natural y exactamente cinco hashtags relevantes.
 - Mantener la continuidad visual y usar las ilustraciones originales cuando se haya pedido reutilizarlas.
 - No asignar fechas/horas definitivas sin acordarlas y comprobar disponibilidad del calendario.
+
+
+## Auditoría de Instagram y Canva — 8 de diciembre de 2026
+
+### Accesos de trabajo confirmados
+- ChatGPT dispone de acceso de lectura a la cuenta profesional de Instagram `@cuerposublevado` mediante Windsor.ai (cuenta conectada: `17841438123255517`).
+- ChatGPT dispone de acceso a la carpeta Canva `Cuerpo sublevado` (folder ID: `FAHdImGTBbg`).
+- El acceso de Instagram consultado en Windsor.ai está limitado por la prueba a los últimos 30 días. No usarlo para afirmar que se ha revisado todo el histórico.
+- Supermetrics está conectado con el correo de trabajo de Cuerpo Sublevado; eso no equivale a autorización de Instagram.
+- No hay contenido programado confirmado en esta auditoría. La programación debe verificarse en Fanpage Karma; el feed publicado de Instagram no permite inferir el calendario futuro.
+
+### Publicaciones verificadas en Instagram (últimos 30 días)
+1. **18 de noviembre de 2026 — Carrusel sobre frases que minimizan el dolor crónico.**
+   - URL: https://www.instagram.com/p/Df5eLeZCmTw/
+   - Tipo: carrusel; publicado en el feed.
+   - Datos consultados: alcance 182, 527 visualizaciones, 1 me gusta, 1 comentario, 2 compartidos y 0 guardados.
+2. **8 de diciembre de 2026 — «Hay un cansancio que no se quita durmiendo: el de tener que luchar para que te escuchen».**
+   - URL: https://www.instagram.com/p/Dgr34SrOCA3/
+   - Tipo: imagen; publicado en el feed.
+   - En el momento de la consulta: alcance 2, 9 visualizaciones, 0 me gusta, 0 comentarios, 0 compartidos y 0 guardados. Son cifras iniciales, no resultados consolidados.
+
+**Límite de auditoría:** Windsor devolvió error al solicitar fechas anteriores al 8 de noviembre por la limitación de historial de la prueba. Por tanto, las dos publicaciones anteriores son las únicas verificadas en esta consulta, no necesariamente las únicas publicadas en la cuenta.
+
+### Inventario de Canva revisado
+Carpeta: `Cuerpo sublevado` (`FAHdImGTBbg`).
+
+**Diseños localizados:**
+- `Carrusel de Instagram Cuerpo Sublevado` — `DAHbTHrA-HY`, 5 páginas. Es una referencia visual existente.
+- `Logo cuerpo Sublevado sinfondo` — `DAHbTB-l70k`, 1 página. Logo original; conservar sin redibujar.
+
+**Imágenes/ilustraciones localizadas:**
+- `Restricciones para hacer ejercicio en casa.png` — `MAHdIrjKmh4`.
+- `Trabajo remoto esfuerzo.jpg` — `MAHdIlLdENE`.
+- `Ocho años después, nuevas preguntas.png` — `MAHdImyByT8`.
+- `consulta médica genial.png` — `MAHdIhvfxg4`.
+- `Ansiedad Flipante.jpg` — `MAHdIhNaK7A`.
+- `Suegra y trabajo.jpg` — `MAHdIki7shk`.
+- `Suegra y trabajo cansado.jpg` — `MAHdIt_mPmA`.
+- `Buena cara, batalla interna.png` — `MAHdIgHZhKI`.
+- `REUNION ACOGEDORA.png` — `MAHdIipW-Pw`.
+- `No me acostumbro al dolor.png` — `MAHdIt6j3is`.
+- `Migraña en una noche de concierto.png` — `MAHdIikYzqQ`.
+- `Hoy no estoy para nadie.png` — `MAHdIhaynlw`; también existen variantes `HOY NO ESTOY PARA NADIE lámina.png` y `Hoy no estoy para nadie (1).png`.
+- También hay recursos de logo y cumpleaños.
+
+La carpeta devuelve estas piezas como imágenes cargadas, no como diseños editables independientes. Su presencia en Canva no demuestra que estén publicadas, aprobadas ni programadas.
+
+### Estado editorial actualizado
+**Ya publicado y no duplicar:**
+- Carrusel de frases que minimizan el dolor crónico (18/11).
+- Publicación sobre luchar para que te escuchen y conseguir respuestas médicas (08/12).
+
+**Preparado en Canva, pendiente de revisar contenido final y publicación:**
+- Restricciones para hacer ejercicio en casa.
+- Trabajo remoto / esfuerzo.
+- Ocho años después, nuevas preguntas.
+- Consulta médica genial.
+- Ansiedad Flipante.
+- Suegra y trabajo / Suegra y trabajo cansado.
+
+**Ideas o piezas existentes que requieren decisión editorial:**
+- Malamadre, malhecha y hasta el moño / historia del parque: idea trabajada en conversación; no se identificó un recurso visual inequívoco en la carpeta revisada.
+- Buena cara, batalla interna; reunión acogedora; no me acostumbro al dolor; migraña en una noche de concierto; hoy no estoy para nadie: recursos presentes en Canva, pero su estado de publicación no queda verificado por la consulta limitada de Instagram.
+
+### Próximo flujo
+1. No repetir las dos publicaciones verificadas.
+2. Abrir y revisar las imágenes existentes en Canva antes de decidir qué reutilizar; mantener protagonista, estilo y composición aprobados.
+3. Priorizar la pieza de ejercicio en casa (ya hay imagen y texto trabajado), después trabajo remoto y luego «Ocho años después, nuevas preguntas».
+4. Comprobar el histórico anterior al 8 de noviembre desde Instagram/otra fuente si se necesita un inventario completo.
+5. Revisar Fanpage Karma para confirmar si existe algún borrador o publicación programada; no marcar nada como programado sin comprobarlo.
+6. Obtener aprobación de la creadora para cada publicación antes de programar o publicar.
