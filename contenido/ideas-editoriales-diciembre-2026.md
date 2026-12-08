@@ -174,3 +174,48 @@ La creadora confirma expresamente que **«Ocho años después, nuevas preguntas�
 
 ### Corrección de auditoría — 8 de diciembre de 2026
 La usuaria confirma que «Consulta médica genial» es la pieza publicada hoy. Por tanto, su recurso Canva `MAHdIhvfxg4` se mueve de pendientes a publicado. No confundirla con «Ocho años después, nuevas preguntas» (`MAHdImyByT8`), que es una pieza distinta y sigue pendiente de revisión/publicación.
+
+
+## Propuesta de programación — siguiente tanda (8 diciembre 2026)
+
+**Importante:** fechas propuestas; todavía NO están programadas en Fanpage Karma. No hay integración confirmada con Fanpage Karma desde esta conversación. Las horas se deben elegir revisando los datos de actividad de la audiencia en esa plataforma.
+
+| Fecha propuesta | Pieza | Recurso Canva | Estado |
+|---|---|---|---|
+| 10 diciembre 2026 | Restricciones para hacer ejercicio en casa | `MAHdIrjKmh4` | Pendiente de revisión final y programación |
+| 13 diciembre 2026 | Trabajo remoto y esfuerzo | `MAHdIlLdENE` | Pendiente de revisión final y programación |
+| 17 diciembre 2026 | Ocho años después, nuevas preguntas | `MAHdImyByT8` | Pendiente de revisión final y programación |
+
+### Caption propuesto — Restricciones para hacer ejercicio en casa
+
+A veces, hasta cuidarte se convierte en otra obligación que pesa. 🖤
+
+Te recomiendan hacer ejercicio para mejorar, pero nadie parece tener en cuenta que no todos los cuerpos responden igual.
+
+Cuando convives con dolor crónico, necesitas pautas adaptadas a tus limitaciones, no una lista de ejercicios que acabas sintiendo como otra tarea imposible.
+
+No se trata de no querer mejorar. Se trata de que la ayuda también tenga en cuenta cómo estás.
+
+La atención adaptada no debería ser un privilegio.
+
+¿Alguna vez has sentido que las pautas que te daban no encajaban contigo?
+
+#DolorCrónico #EnfermedadesInvisibles #Fibromialgia #Fisioterapia #CuerpoSublevado
+
+### Caption propuesto — Trabajo remoto y esfuerzo
+
+Trabajar desde casa no significa que estés descansando. 🖤
+
+A veces parece que, por no salir de casa, trabajar debería costarte menos. Como si el dolor, el cansancio y las limitaciones desaparecieran al cerrar la puerta.
+
+Pero estar en casa no convierte tu jornada en algo más fácil. También hay días en los que sentarte delante del ordenador ya supone un esfuerzo enorme.
+
+No confundamos trabajar desde casa con estar disponible para todo ni con tener energía de sobra.
+
+¿También te han hecho sentir que trabajar desde casa «no cuenta» como esfuerzo?
+
+#DolorCrónico #TrabajoRemoto #EnfermedadesInvisibles #FatigaCrónica #CuerpoSublevado
+
+### Caption — Ocho años después, nuevas preguntas
+
+**Pendiente de redactar y revisar** para no repetir el enfoque de la publicación del 8 de diciembre sobre luchar para que te escuchen. Esta pieza debe centrarse en el paso del tiempo, la incertidumbre y las barreras para avanzar en la investigación, sin afirmar un diagnóstico confirmado.
