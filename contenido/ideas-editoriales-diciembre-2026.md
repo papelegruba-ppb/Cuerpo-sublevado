@@ -178,7 +178,7 @@ La usuaria confirma que «Consulta médica genial» es la pieza publicada hoy. P
 
 ## Propuesta de programación — siguiente tanda (8 diciembre 2026)
 
-**Importante:** fechas propuestas; todavía NO están programadas en Fanpage Karma. No hay integración confirmada con Fanpage Karma desde esta conversación. Las horas se deben elegir revisando los datos de actividad de la audiencia en esa plataforma.
+**Importante:** calendario espaciado aproximadamente cada dos semanas, con fechas propuestas; todavía NO están programadas en Fanpage Karma. No hay integración confirmada con Fanpage Karma desde esta conversación. Las horas se deben elegir revisando los datos de actividad de la audiencia en esa plataforma. Se elige esta cadencia porque ahora mismo hay pocas ideas nuevas y conviene mantener continuidad sin agotar el material disponible.
 
 | Fecha propuesta | Pieza | Recurso Canva | Estado |
 |---|---|---|---|
@@ -232,3 +232,7 @@ No pedimos certezas inventadas. Pedimos que se pueda investigar, valorar y acomp
 
 
 **Ajuste de ritmo — 8 diciembre 2026:** La usuaria solicita espaciar más las publicaciones porque no dispone de más ideas por ahora. Se establece una frecuencia provisional de una publicación semanal, con fechas propuestas 15, 22 y 29 de diciembre. Fechas aún no programadas en Fanpage Karma.
+
+
+### Ajuste de cadencia — 8 de diciembre de 2026
+La usuaria solicita espaciar las publicaciones porque no dispone ahora de más ideas. Se sustituye el calendario inicial de varios posts por semana por una cadencia aproximada quincenal: 22/12/2026, 05/01/2027 y 19/01/2027. Fechas orientativas, no programadas aún.
