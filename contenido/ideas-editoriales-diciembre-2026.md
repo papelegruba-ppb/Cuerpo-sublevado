@@ -171,3 +171,6 @@ La creadora confirma que estas dos últimas también están publicadas, aunque n
 
 ### Corrección de estado — confirmación de la creadora
 La creadora confirma expresamente que **«Ocho años después, nuevas preguntas»** y **«Consulta médica genial»** ya están publicadas. Ambas pasan a estado publicado y quedan excluidas de cualquier cola de programación. La consulta de Windsor.ai disponible solo cubrió el último mes y no debe usarse como histórico exhaustivo.
+
+### Corrección de auditoría — 8 de diciembre de 2026
+La usuaria confirma que «Consulta médica genial» es la pieza publicada hoy. Por tanto, su recurso Canva `MAHdIhvfxg4` se mueve de pendientes a publicado. No confundirla con «Ocho años después, nuevas preguntas» (`MAHdImyByT8`), que es una pieza distinta y sigue pendiente de revisión/publicación.
