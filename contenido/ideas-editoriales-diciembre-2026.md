@@ -216,6 +216,16 @@ No confundamos trabajar desde casa con estar disponible para todo ni con tener e
 
 #DolorCrónico #TrabajoRemoto #EnfermedadesInvisibles #FatigaCrónica #CuerpoSublevado
 
-### Caption — Ocho años después, nuevas preguntas
+### Caption propuesto — Ocho años después, nuevas preguntas
 
-**Pendiente de redactar y revisar** para no repetir el enfoque de la publicación del 8 de diciembre sobre luchar para que te escuchen. Esta pieza debe centrarse en el paso del tiempo, la incertidumbre y las barreras para avanzar en la investigación, sin afirmar un diagnóstico confirmado.
+Ocho años después, hay preguntas que siguen sin respuesta. 🖤
+
+El tiempo pasa, las consultas se acumulan y una aprende a convivir con la incertidumbre. Pero acostumbrarte a vivir así no significa que hayas dejado de necesitar explicaciones.
+
+A veces aparece una nueva posibilidad de investigar, una persona dispuesta a mirar más allá… y vuelves a reunir fuerzas para intentarlo otra vez.
+
+No pedimos certezas inventadas. Pedimos que se pueda investigar, valorar y acompañar cada caso con rigor.
+
+¿Cuánto tiempo llevas buscando respuestas?
+
+#DolorCrónico #EhlersDanlos #EnfermedadesRaras #EnfermedadesInvisibles #CuerpoSublevado
