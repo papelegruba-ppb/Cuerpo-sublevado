@@ -182,9 +182,9 @@ La usuaria confirma que «Consulta médica genial» es la pieza publicada hoy. P
 
 | Fecha propuesta | Pieza | Recurso Canva | Estado |
 |---|---|---|---|
-| 10 diciembre 2026 | Restricciones para hacer ejercicio en casa | `MAHdIrjKmh4` | Pendiente de revisión final y programación |
-| 13 diciembre 2026 | Trabajo remoto y esfuerzo | `MAHdIlLdENE` | Pendiente de revisión final y programación |
-| 17 diciembre 2026 | Ocho años después, nuevas preguntas | `MAHdImyByT8` | Pendiente de revisión final y programación |
+| 15 diciembre 2026 | Restricciones para hacer ejercicio en casa | `MAHdIrjKmh4` | Pendiente de revisión final y programación |
+| 22 diciembre 2026 | Trabajo remoto y esfuerzo | `MAHdIlLdENE` | Pendiente de revisión final y programación |
+| 29 diciembre 2026 | Ocho años después, nuevas preguntas | `MAHdImyByT8` | Pendiente de revisión final y programación |
 
 ### Caption propuesto — Restricciones para hacer ejercicio en casa
 
@@ -229,3 +229,6 @@ No pedimos certezas inventadas. Pedimos que se pueda investigar, valorar y acomp
 ¿Cuánto tiempo llevas buscando respuestas?
 
 #DolorCrónico #EhlersDanlos #EnfermedadesRaras #EnfermedadesInvisibles #CuerpoSublevado
+
+
+**Ajuste de ritmo — 8 diciembre 2026:** La usuaria solicita espaciar más las publicaciones porque no dispone de más ideas por ahora. Se establece una frecuencia provisional de una publicación semanal, con fechas propuestas 15, 22 y 29 de diciembre. Fechas aún no programadas en Fanpage Karma.
