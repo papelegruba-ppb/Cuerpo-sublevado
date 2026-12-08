@@ -64,3 +64,33 @@ Este documento recoge las ideas compartidas durante la sesión. Son líneas edit
 2. Confirmar si «Ansiedad flipante» y «Trabajo remoto/esfuerzo» son la misma publicación o dos diseños diferentes.
 3. Preparar los carruseles de «Restricciones para hacer ejercicio» y «Ocho años después, nuevas preguntas».
 4. Mantener el carrusel del parque como línea ya trabajada, pendiente de aprobación final.
+
+
+## Estrategia de crecimiento y monetización — 8 de diciembre de 2026
+
+### Situación actual
+- La cuenta de Instagram es de tipo profesional, pero la creadora indica que todavía no cumple los requisitos para monetizar y que no hay contenido programado.
+- No iniciar todavía acciones de monetización, afiliación ni búsqueda de colaboraciones comerciales. Se consideran objetivos de una fase posterior.
+- Prioridad actual: construir una presencia constante, una biblioteca de contenido y una comunidad activa.
+- La conexión de Supermetrics realizada hasta ahora es con el correo de Cuerpo Sublevado; no asumir que Instagram está autorizado o conectado para publicar/programar.
+- Herramienta que la creadora utiliza actualmente para planificar/programar publicaciones: Fanpage Karma (https://www.fanpagekarma.com/). Canva para diseño y Windsor.ai para analítica. No afirmar que una publicación está programada hasta verificarlo.
+
+### Fases
+1. **Ahora — preparación y crecimiento:** producir contenido de forma constante, crear una reserva de publicaciones, organizar un calendario de 30 días y fomentar alcance, compartidos, guardados, comentarios y seguidores.
+2. **Después — consolidación:** revisar resultados y ajustar formatos, temas y frecuencia.
+3. **Más adelante — monetización:** estudiar colaboraciones con marcas, contenido de marca y afiliación cuando la cuenta tenga comunidad y cumpla los requisitos de Instagram.
+
+### Próximas publicaciones que ya se han trabajado o planteado
+Orden editorial provisional; no son fechas de publicación ni programación confirmada:
+1. **Restricciones para hacer ejercicio:** frustración de recibir pautas que no se adaptan a las limitaciones y se convierten en otra obligación. Texto trabajado; falta crear/validar imagen.
+2. **Trabajar desde casa no significa estar siempre disponible:** esfuerzo, interrupciones y expectativas de disponibilidad. Referencia visual existente pendiente de localizar/validar.
+3. **Ocho años después, nuevas preguntas:** búsqueda de respuestas y barreras para investigar una posible condición de Ehlers-Danlos. Idea recopilada; falta desarrollar texto y confirmar detalles.
+4. **Malamadre, malhecha y hasta el moño:** experiencia del parque y del hijo que aprendió a pedir a otras madres que lo columpiaran. Concepto trabajado; falta aprobación final y selección visual.
+5. **Ansiedad flipante:** pieza existente en Canva; revisar su relación con la publicación de trabajo remoto antes de duplicar temas.
+6. **Consulta médica / investigación de Ehlers-Danlos:** publicación ilustrada aprobada por la creadora y pie de foto trabajado. Pendiente comprobar dimensiones finales, firma original y estado de publicación; no dar por programada.
+
+### Reglas operativas
+- Preparar contenido y calendario primero; programar solo después de revisión y aprobación explícita.
+- Mantener la estructura de copy aprobada: gancho emocional, desarrollo breve, reivindicación, CTA corto, SEO natural y exactamente cinco hashtags relevantes.
+- Mantener la continuidad visual y usar las ilustraciones originales cuando se haya pedido reutilizarlas.
+- No asignar fechas/horas definitivas sin acordarlas y comprobar disponibilidad del calendario.
